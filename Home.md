@@ -1,8 +1,11 @@
-# How to build on HamoniKR 4.0
+# How to build from source on HamoniKR 4.0
 
 REF : https://docs.activitywatch.net/en/latest/installing-from-source.html
 
 ```
+# clone
+git clone --recursive https://github.com/ActivityWatch/activitywatch.git
+
 # edit aw-server/Makefile as below:
 
 build: aw_webui
