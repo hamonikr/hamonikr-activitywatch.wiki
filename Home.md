@@ -35,6 +35,7 @@ source venv/bin/activate
 
 #
 pip3 install pymongo
+pip3 install altgraph
 
 # build
 make build
