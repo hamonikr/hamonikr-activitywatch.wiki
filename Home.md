@@ -17,6 +17,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source $HOME/.cargo/env
 rustup install nightly
 rustup default nightly
+cargo update
 
 # nodejs 14
 curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
@@ -40,13 +41,3 @@ make package
 
 
 ```
-
-### TBD
-Some errors have detailed explanations: E0220, E0407, E0437, E0658.
-For more information about an error, try `rustc --explain E0220`.
-error: could not compile `rocket`
-
-To learn more, run the command again with --verbose.
-warning: build failed, waiting for other jobs to finish...
-error: build failed
-make[1]: *** [Makefile:19: aw-server] 오류 101
