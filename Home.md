@@ -33,6 +33,9 @@ sudo apt install python3-dev
 python3 -m venv venv
 source venv/bin/activate
 
+#
+pip3 install pymongo
+
 # build
 make build
 
