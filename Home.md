@@ -5,7 +5,7 @@ REF : https://docs.activitywatch.net/en/latest/installing-from-source.html
 ```
 # Install nodejs 14
 curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
-cho "deb [signed-by=/usr/share/keyrings/yarnkey.gpg] https://dl.yarnpkg.com/debian stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+echo "deb [signed-by=/usr/share/keyrings/yarnkey.gpg] https://dl.yarnpkg.com/debian stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 sudo apt install -y nodejs
 
 # install rustup
